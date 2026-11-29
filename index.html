@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ID Selector */
+        #student-card {
+            width: 300px;
+            max-width: calc(100% - 54px);
+            padding: 25px;
+            border: 2px solid #2563eb;
+            margin: 50px auto;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* Class Selectors */
+        .student-name {
+            color: #2563eb;
+            font-size: 26px;
+        }
+
+        .student-info {
+            color: #333333;
+            font-size: 18px;
+            margin: 12px;
+        }
+
+        .profile-button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: 1px solid #2563eb;
+            margin: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .profile-button:hover {
+            background-color: #1746b5;
+        }
+    </style>
+</head>
+<body>
+    <div id="student-card">
+        <h2 class="student-name">Rahul Kumar</h2>
+        <p class="student-info"><strong>Roll No:</strong> MCA102</p>
+        <p class="student-info"><strong>Course:</strong> MCA</p>
+        <p class="student-info"><strong>College:</strong> ABC University</p>
+        <button type="button" class="profile-button">View Profile</button>
+    </div>
+</body>
+</html>
